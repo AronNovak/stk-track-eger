@@ -21,6 +21,7 @@
   <material name="eg_rail.png" ignore="Y"/>
   <material name="eg_ballast.png" ignore="Y"/>
   <material name="eg_railhead.png" ignore="Y"/>
+  <material name="eg_crossing.png" ignore="Y"/>
   <material name="eg_arrow_left.png" shader="alphatest" ignore="Y"/>
   <material name="eg_arrow_right.png" shader="alphatest" ignore="Y"/>
   <material name="eg_arrow_straight.png" shader="alphatest" ignore="Y"/>

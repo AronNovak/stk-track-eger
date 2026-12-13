@@ -1,6 +1,6 @@
 # Eger - Vár
 
-A [SuperTuxKart](https://supertuxkart.net) add-on track in Eger, from the town up into its castle. The lap starts on Vécsey Sándor utca, climbs over the railway onto Bástya utca and takes the castle's approach road through the gate in the north wall. Inside it runs past the Gothic bishop's palace, the Dobó bastion, the Ágyúdomb's cannons, the Varkoch gate and the cathedral ruins, then out along the north rampart, where it jumps off the wall down towards Servita utca and the Minaret. Signs show the way at every junction.
+A [SuperTuxKart](https://supertuxkart.net) add-on track in Eger, from the town up into its castle. The lap starts on Vécsey Sándor utca, climbs over the railway onto Bástya utca and takes the castle's approach road through the gate in the north wall. Inside it runs past the Gothic bishop's palace, the Dobó bastion, the Ágyúdomb's cannons, the Varkoch gate and the cathedral ruins, then out along the north rampart, where it jumps off the wall down towards Servita utca and the Minaret. The Eger–Szilvásvárad line's Bzmot railcar runs through both level crossings and flattens karts it catches on the rails. Signs show the way at every junction.
 
 ![Screenshot](sshot-eger.jpg)
 
