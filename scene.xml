@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<scene>
+  <track model="eger_track.spm" x="0" y="0" z="0">
+    <static-object model="eger_track_1.spm" xyz="0.00 0.00 0.00" hpr="0.0 0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object model="eger_track_2.spm" xyz="0.00 0.00 0.00" hpr="0.0 0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object model="eg_buildings.spm" xyz="0.00 0.00 0.00" hpr="0.0 0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object model="eg_far.spm" xyz="0.00 0.00 0.00" hpr="0.0 0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object model="eg_far_1.spm" xyz="0.00 0.00 0.00" hpr="0.0 0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object model="eg_far_2.spm" xyz="0.00 0.00 0.00" hpr="0.0 0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object model="eg_far_3.spm" xyz="0.00 0.00 0.00" hpr="0.0 0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object model="eg_far_4.spm" xyz="0.00 0.00 0.00" hpr="0.0 0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object model="eg_far_5.spm" xyz="0.00 0.00 0.00" hpr="0.0 0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object model="eg_vegetation.spm" xyz="0.00 0.00 0.00" hpr="0.0 0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object model="eg_props.spm" xyz="0.00 0.00 0.00" hpr="0.0 0.0 0.0" scale="1.00 1.00 1.00"/>
+  </track>
+  <sun fog="true" fog-color="196 210 228" fog-max="0.5" fog-start="600.00" fog-end="9000.00" xyz="-260.00 520.00 -200.00" sun-specular="255 255 255" sun-diffuse="255 246 226" ambient="138 134 126"/>
+  <sky-box texture="eg_sky_top.png eg_sky_bottom.png eg_sky_side.png eg_sky_side.png eg_sky_side.png eg_sky_side.png" sh-texture="blue_sky_ibl.jpg blue_sky_ibl.jpg blue_sky_ibl.jpg blue_sky_ibl.jpg blue_sky_ibl.jpg blue_sky_ibl.jpg"/>
+  <camera far="12000.0"/>
+  <checks>
+    <check-lap kind="lap" same-group="0" other-ids="1"/>
+    <check-line kind="activate" other-ids="2" p1="190.17 85.67 167.98" p2="178.34 85.67 177.53" same-group="1"/>
+    <check-line kind="activate" other-ids="3" p1="37.84 79.91 71.07" p2="42.92 79.91 84.97" same-group="2"/>
+    <check-line kind="activate" other-ids="4" p1="7.78 74.60 -51.22" p2="-4.80 74.60 -59.02" same-group="3"/>
+    <check-line kind="activate" other-ids="5" p1="74.81 83.00 79.29" p2="87.30 83.00 76.50" same-group="4"/>
+    <check-line kind="activate" other-ids="0" p1="59.29 80.88 111.35" p2="60.84 80.88 125.67" same-group="5"/>
+  </checks>
+  <item id="eg.000" x="32.87" y="72.68" z="206.84"/>
+  <item id="eg.001" x="33.24" y="72.68" z="204.88"/>
+  <item id="eg.002" x="33.61" y="72.68" z="202.91"/>
+  <item id="eg.003" x="33.98" y="72.68" z="200.95"/>
+  <banana id="eg.004" x="93.84" y="77.50" z="210.49"/>
+  <banana id="eg.005" x="94.17" y="77.50" z="207.51"/>
+  <small-nitro id="eg.006" x="122.45" y="79.90" z="209.22"/>
+  <item id="eg.007" x="184.02" y="85.73" z="168.43"/>
+  <item id="eg.008" x="182.06" y="85.73" z="169.98"/>
+  <item id="eg.009" x="180.10" y="85.73" z="171.53"/>
+  <item id="eg.010" x="140.62" y="81.62" z="112.60"/>
+  <item id="eg.011" x="139.06" y="81.62" z="114.42"/>
+  <item id="eg.012" x="60.45" y="82.40" z="69.26"/>
+  <item id="eg.013" x="61.17" y="82.40" z="71.65"/>
+  <item id="eg.014" x="61.89" y="82.40" z="74.04"/>
+  <banana id="eg.015" x="-2.84" y="76.94" z="58.15"/>
+  <banana id="eg.016" x="-5.64" y="76.94" z="59.21"/>
+  <big-nitro id="eg.017" x="-19.98" y="76.01" z="10.81"/>
+  <item id="eg.018" x="0.73" y="75.01" z="-48.31"/>
+  <item id="eg.019" x="-1.54" y="75.01" z="-49.34"/>
+  <item id="eg.020" x="-3.82" y="75.01" z="-50.37"/>
+  <item id="eg.021" x="53.61" y="81.06" z="-37.92"/>
+  <item id="eg.022" x="55.89" y="81.06" z="-38.94"/>
+  <item id="eg.023" x="58.17" y="81.06" z="-39.96"/>
+  <item id="eg.024" x="78.43" y="85.29" z="47.47"/>
+  <item id="eg.025" x="80.81" y="85.29" z="47.78"/>
+  <small-nitro id="eg.026" x="79.72" y="81.19" z="118.66"/>
+  <item id="eg.027" x="33.77" y="79.01" z="120.50"/>
+  <item id="eg.028" x="34.56" y="79.01" z="122.87"/>
+  <item id="eg.029" x="35.36" y="79.01" z="125.24"/>
+  <item id="eg.030" x="-58.34" y="67.23" z="160.63"/>
+  <item id="eg.031" x="-56.25" y="67.23" z="159.26"/>
+  <item id="eg.032" x="-54.16" y="67.23" z="157.89"/>
+  <default-start karts-per-row="3" forwards-distance="1.60" sidewards-distance="2.60" upwards-distance="0.10"/>
+</scene>

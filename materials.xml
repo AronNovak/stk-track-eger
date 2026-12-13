@@ -1,0 +1,114 @@
+<?xml version="1.0"?>
+<materials>
+  <material name="eg_grass.png" max-speed="0.7" slowdown-time="1.0"/>
+  <material name="eg_litter.png" max-speed="0.6" slowdown-time="1.0"/>
+  <material name="eg_hillside.png" max-speed="0.6" slowdown-time="1.0"/>
+  <material name="eg_vineyard.png" max-speed="0.6" slowdown-time="1.0"/>
+  <material name="eg_farmland.png" max-speed="0.6" slowdown-time="1.0"/>
+  <material name="eg_urban.png" max-speed="0.8" slowdown-time="1.0"/>
+  <material name="eg_rock.png" max-speed="0.6" slowdown-time="1.0"/>
+  <material name="eg_foliage.png" shader="alphatest" backface-culling="n" ignore="Y"/>
+  <material name="eg_foliage_dark.png" shader="alphatest" backface-culling="n" ignore="Y"/>
+  <material name="eg_foliage_light.png" shader="alphatest" backface-culling="n" ignore="Y"/>
+  <material name="eg_pine.png" shader="alphatest" backface-culling="n" ignore="Y"/>
+  <material name="eg_railing.png" shader="alphatest" backface-culling="n"/>
+  <material name="eg_catenary.png" shader="alphatest" backface-culling="n" ignore="Y"/>
+  <material name="eg_xing.png" shader="alphatest" backface-culling="n" ignore="Y"/>
+  <material name="eg_checker.png" ignore="Y"/>
+  <material name="eg_banner.png" ignore="Y"/>
+  <material name="eg_flag_hu.png" backface-culling="n" ignore="Y"/>
+  <material name="eg_lantern.png" shader="unlit"/>
+  <material name="eg_rail.png" ignore="Y"/>
+  <material name="eg_ballast.png" ignore="Y"/>
+  <material name="eg_railhead.png" ignore="Y"/>
+  <material name="eg_arrow_left.png" shader="alphatest" ignore="Y"/>
+  <material name="eg_arrow_right.png" shader="alphatest" ignore="Y"/>
+  <material name="eg_arrow_straight.png" shader="alphatest" ignore="Y"/>
+  <material name="eg_boost.png">
+    <zipper duration="2.5" max-speed-increase="10.0" fade-out-time="2.0" speed-gain="8.0" min-speed="-1.0"/>
+  </material>
+  <material name="eg_sign_0.png" ignore="Y"/>
+  <material name="eg_sign_1.png" ignore="Y"/>
+  <material name="eg_sign_2.png" ignore="Y"/>
+  <material name="eg_sign_3.png" ignore="Y"/>
+  <material name="eg_sign_4.png" ignore="Y"/>
+  <material name="eg_sign_5.png" ignore="Y"/>
+  <material name="eg_sign_6.png" ignore="Y"/>
+  <material name="eg_sign_7.png" ignore="Y"/>
+  <material name="eg_sign_8.png" ignore="Y"/>
+  <material name="eg_sign_9.png" ignore="Y"/>
+  <material name="eg_sign_10.png" ignore="Y"/>
+  <material name="eg_sign_11.png" ignore="Y"/>
+  <material name="eg_sign_12.png" ignore="Y"/>
+  <material name="eg_sign_13.png" ignore="Y"/>
+  <material name="eg_sign_14.png" ignore="Y"/>
+  <material name="eg_sign_15.png" ignore="Y"/>
+  <material name="eg_sign_16.png" ignore="Y"/>
+  <material name="eg_sign_17.png" ignore="Y"/>
+  <material name="eg_sign_18.png" ignore="Y"/>
+  <material name="eg_sign_19.png" ignore="Y"/>
+  <material name="eg_sign_20.png" ignore="Y"/>
+  <material name="eg_sign_21.png" ignore="Y"/>
+  <material name="eg_sign_22.png" ignore="Y"/>
+  <material name="eg_sign_23.png" ignore="Y"/>
+  <material name="eg_sign_24.png" ignore="Y"/>
+  <material name="eg_sign_25.png" ignore="Y"/>
+  <material name="eg_sign_26.png" ignore="Y"/>
+  <material name="eg_sign_27.png" ignore="Y"/>
+  <material name="eg_sign_28.png" ignore="Y"/>
+  <material name="eg_sign_29.png" ignore="Y"/>
+  <material name="eg_sign_30.png" ignore="Y"/>
+  <material name="eg_sign_31.png" ignore="Y"/>
+  <material name="eg_sign_32.png" ignore="Y"/>
+  <material name="eg_sign_33.png" ignore="Y"/>
+  <material name="eg_sign_34.png" ignore="Y"/>
+  <material name="eg_sign_35.png" ignore="Y"/>
+  <material name="eg_sign_36.png" ignore="Y"/>
+  <material name="eg_sign_37.png" ignore="Y"/>
+  <material name="eg_sign_38.png" ignore="Y"/>
+  <material name="eg_sign_39.png" ignore="Y"/>
+  <material name="eg_sign_40.png" ignore="Y"/>
+  <material name="eg_sign_41.png" ignore="Y"/>
+  <material name="eg_sign_42.png" ignore="Y"/>
+  <material name="eg_sign_43.png" ignore="Y"/>
+  <material name="eg_sign_44.png" ignore="Y"/>
+  <material name="eg_sign_45.png" ignore="Y"/>
+  <material name="eg_sign_46.png" ignore="Y"/>
+  <material name="eg_sign_47.png" ignore="Y"/>
+  <material name="eg_sign_48.png" ignore="Y"/>
+  <material name="eg_sign_49.png" ignore="Y"/>
+  <material name="eg_sign_50.png" ignore="Y"/>
+  <material name="eg_sign_51.png" ignore="Y"/>
+  <material name="eg_sign_52.png" ignore="Y"/>
+  <material name="eg_sign_53.png" ignore="Y"/>
+  <material name="eg_sign_54.png" ignore="Y"/>
+  <material name="eg_sign_55.png" ignore="Y"/>
+  <material name="eg_sign_56.png" ignore="Y"/>
+  <material name="eg_sign_57.png" ignore="Y"/>
+  <material name="eg_sign_58.png" ignore="Y"/>
+  <material name="eg_sign_59.png" ignore="Y"/>
+  <material name="eg_sign_60.png" ignore="Y"/>
+  <material name="eg_sign_61.png" ignore="Y"/>
+  <material name="eg_sign_62.png" ignore="Y"/>
+  <material name="eg_sign_63.png" ignore="Y"/>
+  <material name="eg_sign_64.png" ignore="Y"/>
+  <material name="eg_sign_65.png" ignore="Y"/>
+  <material name="eg_sign_66.png" ignore="Y"/>
+  <material name="eg_sign_67.png" ignore="Y"/>
+  <material name="eg_sign_68.png" ignore="Y"/>
+  <material name="eg_sign_69.png" ignore="Y"/>
+  <material name="eg_sign_70.png" ignore="Y"/>
+  <material name="eg_sign_71.png" ignore="Y"/>
+  <material name="eg_sign_72.png" ignore="Y"/>
+  <material name="eg_sign_73.png" ignore="Y"/>
+  <material name="eg_sign_74.png" ignore="Y"/>
+  <material name="eg_sign_75.png" ignore="Y"/>
+  <material name="eg_sign_76.png" ignore="Y"/>
+  <material name="eg_sign_77.png" ignore="Y"/>
+  <material name="eg_sign_78.png" ignore="Y"/>
+  <material name="eg_sign_79.png" ignore="Y"/>
+  <material name="eg_sign_80.png" ignore="Y"/>
+  <material name="eg_sign_81.png" ignore="Y"/>
+  <material name="eg_sign_82.png" ignore="Y"/>
+  <material name="eg_sign_83.png" ignore="Y"/>
+</materials>
