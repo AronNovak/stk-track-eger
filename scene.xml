@@ -18,11 +18,11 @@
   <camera far="12000.0"/>
   <checks>
     <check-lap kind="lap" same-group="0" other-ids="1"/>
-    <check-line kind="activate" other-ids="2" p1="190.17 85.67 167.98" p2="178.34 85.67 177.53" same-group="1"/>
-    <check-line kind="activate" other-ids="3" p1="37.84 79.91 71.07" p2="42.92 79.91 84.97" same-group="2"/>
-    <check-line kind="activate" other-ids="4" p1="7.78 74.60 -51.22" p2="-4.80 74.60 -59.02" same-group="3"/>
-    <check-line kind="activate" other-ids="5" p1="74.81 83.00 79.29" p2="87.30 83.00 76.50" same-group="4"/>
-    <check-line kind="activate" other-ids="0" p1="59.29 80.88 111.35" p2="60.84 80.88 125.67" same-group="5"/>
+    <check-line kind="activate" other-ids="2" p1="191.95 85.43 162.18" p2="172.16 85.43 177.78" same-group="1"/>
+    <check-line kind="activate" other-ids="3" p1="53.04 81.65 62.19" p2="58.44 81.65 80.19" same-group="2"/>
+    <check-line kind="activate" other-ids="4" p1="-2.08 76.58 40.91" p2="-16.65 76.58 47.04" same-group="3"/>
+    <check-line kind="activate" other-ids="5" p1="70.91 83.00 80.17" p2="85.35 83.00 76.94" same-group="4"/>
+    <check-line kind="activate" other-ids="0" p1="59.56 80.88 113.84" p2="60.57 80.88 123.18" same-group="5"/>
   </checks>
   <item id="eg.000" x="32.87" y="72.68" z="206.84"/>
   <item id="eg.001" x="33.24" y="72.68" z="204.88"/>
